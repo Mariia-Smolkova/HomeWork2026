@@ -1,0 +1,81 @@
+.cloud_1 {
+  animation: move 15s linear infinite;
+}
+
+@keyframes move {
+  0% {
+    transform: translate(-100%, 0);
+  }
+
+  100% {
+    transform: translate(100vw, 0);
+  }
+}
+.cloud_2 {
+  animation: move 10s linear infinite;
+}
+@keyframes move {
+  0% {
+    transform: translate(-100%, 0);
+  }
+
+  100% {
+    transform: translate(100vw, 0);
+  }
+}
+.cloud_3 {
+  animation: move 8s linear infinite;
+}
+@keyframes move-cloud {
+  0% {
+    transform: translate(-100%, 0);
+  }
+
+  100% {
+    transform: translate(100vw, 0);
+  }
+}
+
+.sun {
+  animation: move-sun 15s ease-in-out infinite;
+}
+
+@keyframes move-sun {
+  0% {
+    transform: translate(-100%, -50%);
+  }
+
+  50% {
+    transform: translate(calc(50vw - 100%), -40vh);
+  }
+
+  100% {
+    transform: translate(100vw, -50%);
+  }
+}
+.container::before {
+  animation: color-sky 15s ease-in-out infinite;
+}
+
+@keyframes color-sky {
+  0%,
+  100% {
+    background: linear-gradient(blue, lightblue);
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+.container::after {
+  animation: color-grass 15s ease-in-out infinite;
+}
+
+@keyframes color-grass {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
